@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Botó Troll</title>
+
+    <!-- Carreguem una font de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background: #f5f5f5;
+      }
+
+      #boto {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background-color: red;
+        cursor: pointer;
+
+        border-right: 0px solid #000;
+	border-left: 0px solid #000;
+        border-bottom: 3px solid #000;
+
+        font-size: 60px;
+      }
+
+      #missatge {
+        margin-top: 20px;
+        font-size: 30px;
+        font-family: "Cinzel Decorative", serif; /* ← Font nova */
+        opacity: 0;
+        transition: 0.3s;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <button id="boto"></button>
+
+    <div id="missatge">ROVIRETA</div>
+
+    <script>
+      boto.onclick = () => {
+        boto.textContent = "😈";
+        missatge.style.opacity = 1;
+        alert("BotóTroll!");
+      };
+    </script>
+
+  </body>
+</html>
